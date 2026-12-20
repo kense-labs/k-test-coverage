@@ -11,5 +11,10 @@ fn main() {
     let bad = test_coverage::merge_hits(a[..], c[..]);
     assert(!bad.ok && bad.rc == 1);
     assert(test_coverage::coverage_diagnostic(bad.rc) == "mismatched_or_empty_line_table");
+    assert(test_coverage::coverage_diagnostic(2) == "negative_hit_count");
+    assert(test_coverage::coverage_diagnostic(99) == "unknown_error");
+    let neg: i64[4] = [1, -1, 0, 0];
+    let e2 = test_coverage::merge_hits(neg[..], b[..]);
+    assert(!e2.ok && e2.rc == 2);
     print("E2E OK");
 }
