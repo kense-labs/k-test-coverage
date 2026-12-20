@@ -1,4 +1,4 @@
-namespace core;
+namespace test_coverage_core;
 
 import std;
 

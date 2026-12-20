@@ -1,7 +1,7 @@
 namespace test_coverage;
 
 import std;
-import .internal.core;
+import .internal.test_coverage_core;
 
 struct CoverageReport {
     ok:            bool = false,
@@ -37,6 +37,6 @@ fn merge_hits(a: const i64[:], b: const i64[:]) -> CoverageReport {
         rc:            0,
         covered_lines: covered,
         total_hits:    hits,
-        permille:      core::pct_permille(covered, a.len),
+        permille:      test_coverage_core::pct_permille(covered, a.len),
     };
 }
