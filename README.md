@@ -1,6 +1,6 @@
 # k-test-coverage
 
-K0852 · 覆盖率汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0852 · 覆盖率汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 代码覆盖率命中汇总器，合并两次运行的逐行命中计数，拒绝长度不匹配或负计数，计算已覆盖行数与千分比覆盖率。
 
@@ -11,7 +11,7 @@ K0852 · 覆盖率汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_coverage;`：
 
 ```sh
-k add kense-labs/k-test-coverage --version "^0.1.0"
+k add kense-labs/k-test-coverage --version "^0.1.1"
 k lock
 k audit
 ```
