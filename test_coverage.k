@@ -11,14 +11,14 @@ struct CoverageReport {
     permille:      i64  = 0,
 }
 
-fn coverage_diagnostic(rc: i64) -> const u8[:] {
+inline fn coverage_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "mismatched_or_empty_line_table"; }
     if rc == 2 { return "negative_hit_count"; }
     return "unknown_error";
 }
 
-fn merge_hits(a: const i64[:], b: const i64[:]) -> CoverageReport {
+inline fn merge_hits(a: const i64[:], b: const i64[:]) -> CoverageReport {
     if a.len == 0 || a.len != b.len {
         return CoverageReport { ok: false, rc: 1, .. };
     }
